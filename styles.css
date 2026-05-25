@@ -1,0 +1,126 @@
+:root {
+  --primary-bg: #000000;
+  --secondary-bg: #16213e;
+  --primary-text: #fff;
+  --secondary-text: #aaa;
+  --accent-color: #7f00ff;
+  --hover-color: #b983ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--primary-bg);
+  color: var(--primary-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-color);
+}
+
+.profile h1 {
+  font: 24px;
+  font-weight: bold;
+}
+
+.profile p {
+  font-size: 14px;
+  margin-top: 5px;
+  color: var(--secondary-text);
+}
+
+.social {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.social a {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--accent-color);
+  border-radius: 50%;
+  text-decoration: none;
+  color: var(--accent-color);
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.social a:hover {
+  background-color: var(--hover-color);
+  color: var(--primary-text);
+}
+
+.links {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.links a {
+  text-decoration: none;
+  color: var(--primary-text);
+  border: 2px solid var(--accent-color);
+  padding: 15px 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.links a:hover {
+  background-color: var(--hover-color);
+  color: var(--primary-bg);
+  transform: scale(1.03);
+}
+
+.icons {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.icons a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--accent-color);
+  border-radius: 50%;
+  text-decoration: none;
+  color: var(--accent-color);
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.icons a:hover {
+  background: var(--hover-color);
+  color: var(--primary-text);
+}
